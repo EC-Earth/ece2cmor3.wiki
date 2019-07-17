@@ -9,3 +9,20 @@ The cmorisation of a restarted experiment, for instance when a scenario experime
 2.  If your experiment starts with leg N than you have to create a new directory output/ifs/N-1 and **move** the first files (e.g. ICM*+201412) from output/ifs/N to output/ifs/N-1
 
 This strategy has been suggested in [#430](https://github.com/EC-Earth/ece2cmor3/issues/430#issuecomment-503214252)  and is successfully tested.
+
+## The version / production date in the CMIP6 directory path
+
+Policy:
+- Publish all the data from the same experiment under the same version
+- Use a version that is nearby the date of the publication.
+
+To achieve this one can use the `ece2cmor3/scripts/versions.sh` script to handle multiple versions which is a copy from Uwe (repo?) Run just `./versions.sh` without arguments for help.
+
+This strategy has been suggested in [#492](https://github.com/EC-Earth/ece2cmor3/issues/492#issuecomment-506663677).
+
+## Elemental cmorisation checks
+
+Check the number of cmorised files per year with for e.g. the `ece2cmor3/scripts/scripts_files-per-year.sh` script, use for instance:
+```
+./scripts_files-per-year.sh  1850 1851 ~/l2/cmorised-results/cmor-cmip-piControl/t264/CMIP6/
+```
