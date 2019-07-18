@@ -10,3 +10,4 @@ See [here](https://github.com/EC-Earth/ece2cmor3/blob/master/README.md) or at th
 See [Recommended strategies page](https://github.com/EC-Earth/ece2cmor3/wiki/Recommended-strategies)
 
 # Known issues
+See [Known issues](https://github.com/EC-Earth/ece2cmor3/wiki/Known-issues)
