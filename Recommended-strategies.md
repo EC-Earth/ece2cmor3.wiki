@@ -10,6 +10,10 @@ The cmorisation of a restarted experiment, for instance when a scenario experime
 
 This strategy has been suggested in [#430](https://github.com/EC-Earth/ece2cmor3/issues/430#issuecomment-503214252)  and is successfully tested.
 
+## Time range to be published at ESGF node.
+
+For the scenario experiments in r1i1p1f1 we included the year 2100. See also discussion at [ec-earth portal issue 675](https://dev.ec-earth.org/issues/675).
+
 ## The version / production date in the CMIP6 directory path
 
 Policy:
