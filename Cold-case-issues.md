@@ -6,3 +6,5 @@ To keep the issue list a bit short and actual, issues which are not really solve
 
 [Check IFS volume estimates #367](https://github.com/EC-Earth/ece2cmor3/issues/367)
 The IFS estimate does not linearly extent in the vertical. Best estimate method: run & cmorise 1 year.
+
+[PISM related variables via IFS #442](https://github.com/EC-Earth/ece2cmor3/issues/442)
