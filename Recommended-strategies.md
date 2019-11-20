@@ -30,3 +30,15 @@ Check the number of cmorised files per year with for e.g. the `ece2cmor3/scripts
 ```
 ./data-qa/scripts/files-per-year.sh  1850 1851 ~/l2/cmorised-results/cmor-cmip-piControl/t264/CMIP6/
 ```
+## Post `ece2cmor3` production / correction of `Ofx sftof` & `fx sftlf`
+A script which produces the correct `Ofx sftof`:
+```
+./data-qa/scripts/sftof.py CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/Ofx/sftof/gn/v20190926/sftof_Ofx_EC-Earth3_historical_r1i1p1f1_gn.nc
+```
+A script which produces the correct `fx sftlf`: for the AOGCM version for r1i1p1f1:
+```
+./data-qa/recipes/sftlf-AOGCM.sh
+```
+This script modifies the metadata (painful exercise), but could be of help, and uses the file constructed by Uwe.
+
+See for both also [here](https://git.smhi.se/ec-earth/data-qa/blob/master/list-of-tests.md).
