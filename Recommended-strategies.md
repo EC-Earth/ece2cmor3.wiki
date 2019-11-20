@@ -20,13 +20,13 @@ Policy:
 - Publish all the data from the same experiment under the same version
 - Use a version that is nearby the date of the publication.
 
-To achieve this one can use the `ece2cmor3/scripts/versions.sh` script to handle multiple versions which is a copy from Uwe (repo?) Run just `./versions.sh` without arguments for help.
+To achieve this one can use the `ece2cmor3/scripts/data-qa/scripts/versions.sh` script to handle multiple versions (this script is a copy from [here](https://git.smhi.se/ec-earth/data-qa/blob/master/list-of-tests.md)). Run just `./versions.sh` without arguments for help.
 
 This strategy has been suggested in [#492](https://github.com/EC-Earth/ece2cmor3/issues/492#issuecomment-506663677).
 
 ## Elemental cmorisation checks
 
-Check the number of cmorised files per year with for e.g. the `ece2cmor3/scripts/scripts_files-per-year.sh` script, use for instance:
+Check the number of cmorised files per year with for e.g. the `ece2cmor3/scripts/data-qa/scripts/files-per-year.sh` script, use for instance:
 ```
-./scripts_files-per-year.sh  1850 1851 ~/l2/cmorised-results/cmor-cmip-piControl/t264/CMIP6/
+./data-qa/scripts/files-per-year.sh  1850 1851 ~/l2/cmorised-results/cmor-cmip-piControl/t264/CMIP6/
 ```
