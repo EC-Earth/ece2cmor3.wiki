@@ -31,7 +31,7 @@ Check the number of cmorised files per year with for e.g. the `ece2cmor3/scripts
 ./data-qa/scripts/files-per-year.sh  1850 1851 ~/l2/cmorised-results/cmor-cmip-piControl/t264/CMIP6/
 ```
 ## Post `ece2cmor3` production / correction of `Ofx sftof` & `fx sftlf`
-A script which produces the correct `Ofx sftof`:
+A script which produces the correct `Ofx sftof` (see [#483](https://github.com/EC-Earth/ece2cmor3/issues/483)):
 ```
 ./data-qa/scripts/sftof.py CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/Ofx/sftof/gn/v20190926/sftof_Ofx_EC-Earth3_historical_r1i1p1f1_gn.nc
 ```
