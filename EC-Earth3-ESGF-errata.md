@@ -5,8 +5,8 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 
 | cmor variable name | table(s) | erratum status | experiment(s) | institute(s) | member(s) | issue(s) |
 | --- | --- | --- | --- | --- | --- | --- |
+| [hfdsl](http://clipc-services.ceda.ac.uk/dreq/u/5d2b76d0-0e25-11e7-bdeb-ac72891c3257.html) | Eday | not reported | all | all | all | [#620](https://github.com/EC-Earth/ece2cmor3/issues/620) |
 | [siconca](http://clipc-services.ceda.ac.uk/dreq/u/5914ab90-9e49-11e5-803c-0d0b866b59f3.html) | SImon, SIday | not reported | all | all | all | [#627](https://github.com/EC-Earth/ece2cmor3/issues/627) |
-|  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
