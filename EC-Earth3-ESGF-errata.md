@@ -5,7 +5,7 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 
 | cmor variable name | table(s) | erratum status | experiment(s) | institute(s) | member(s) | issue(s) |
 | --- | --- | --- | --- | --- | --- | --- |
-| siconca | SImon, SIday | not reported | all | all | all | #627 |
+| [siconca](http://clipc-services.ceda.ac.uk/dreq/u/5914ab90-9e49-11e5-803c-0d0b866b59f3.html) | SImon, SIday | not reported | all | all | all | [#627](https://github.com/EC-Earth/ece2cmor3/issues/627) |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
