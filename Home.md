@@ -16,3 +16,6 @@ See [Known issues](https://github.com/EC-Earth/ece2cmor3/wiki/Known-issues)
 To keep the issue list a bit short and actual, issues which are not really solved but which have no expected progress can be listed here.
 
 See [Cold case issues](https://github.com/EC-Earth/ece2cmor3/wiki/Cold-case-issues)
+
+# EC-Earth3 ESGF errata
+See [EC-Earth3 ESGF errata](https://github.com/EC-Earth/ece2cmor3/wiki/EC-Earth3-ESGF-errata) for an overview of issues which are or need to be reported at the  [errata service](https://errata.es-doc.org/static/index.html).
