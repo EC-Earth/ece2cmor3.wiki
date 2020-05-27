@@ -4,7 +4,7 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 
 | cmor variable name | table(s) | erratum status | experiment(s) | institute(s) | member(s) | issue(s) |
 | --- | --- | --- | --- | --- | --- | --- |
-| longitude | all | reported, partly solved | all | all | all | [#553](https://github.com/EC-Earth/ece2cmor3/issues/553) |
+| longitude | all | reported, partly solved | all | all | all | [#553](https://github.com/EC-Earth/ece2cmor3/issues/553), [#731](https://dev.ec-earth.org/issues/731) |
 | [evspsbl](http://clipc-services.ceda.ac.uk/dreq/u/089961a3af4d54d5fb045cf3750e760c.html) | Amon, Eday, CF3hr |  not reported | all | all | all | [#768](https://dev.ec-earth.org/issues/768#note-13) |
 | [hfdsl](http://clipc-services.ceda.ac.uk/dreq/u/5d2b76d0-0e25-11e7-bdeb-ac72891c3257.html) | Eday | not reported | all | all | all | [#620](https://github.com/EC-Earth/ece2cmor3/issues/620) |
 | rsut, rsutcs  |  | not reported | PRIMAVERA |  |  | [#599](https://github.com/EC-Earth/ece2cmor3/issues/599) |
