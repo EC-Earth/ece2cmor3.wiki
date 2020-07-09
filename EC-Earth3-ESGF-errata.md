@@ -11,7 +11,7 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 |[msftbarot](http://clipc-services.ceda.ac.uk/dreq/u/5edcb9a162e51d0a2c8d42a75bed04ef.html)  | Omon  | not reported | [#763](https://dev.ec-earth.org/issues/763) |  |  |  |  |
 | [rsdscs](http://clipc-services.ceda.ac.uk/dreq/u/d0a35d5c99a0aa93ad4069cfe83bf748.html) | Amon, Eday, CF3hr | not reported | [#826](https://dev.ec-earth.org/issues/826) | no | all | all | all |
 | rsut, rsutcs  |  | not reported | [#599](https://github.com/EC-Earth/ece2cmor3/issues/599) | no | PRIMAVERA |  |  |
-| [siconca](http://clipc-services.ceda.ac.uk/dreq/u/5914ab90-9e49-11e5-803c-0d0b866b59f3.html) | SImon, SIday | not reported | [#627](https://github.com/EC-Earth/ece2cmor3/issues/627) | yes* | all | all | all |
+| [siconca](http://clipc-services.ceda.ac.uk/dreq/u/5914ab90-9e49-11e5-803c-0d0b866b59f3.html) | SImon, SIday | reported for [NSC data nodes](https://errata.es-doc.org/static/view.html?uid=c6fa7e9f-c544-ed21-9fc5-a911d86b680f) | [#627](https://github.com/EC-Earth/ece2cmor3/issues/627) | yes* | all | all | all |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
