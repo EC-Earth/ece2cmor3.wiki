@@ -1,0 +1,14 @@
+Those who used (because they followed the default `ece2cmor3` checkout instruction):
+```
+ git clone https://github.com/EC-Earth/ece2cmor3.git
+```
+
+get a warning message with the subject `[GitHub] Deprecation Notice` since January 2021, reading:
+
+```
+   Hi @*,
+
+   You recently used a password to access the repository at EC-Earth/ece2cmor3 with git using git/*
+
+   Basic authentication using a password to Git is deprecated and will soon no longer work. Visit https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/ for more information around suggested workarounds and removal dates.
+```
