@@ -13,8 +13,8 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 | rsut, rsutcs  |  | not reported | [#599](https://github.com/EC-Earth/ece2cmor3/issues/599) | no | PRIMAVERA |  |  |
 | [siconca](http://clipc-services.ceda.ac.uk/dreq/u/5914ab90-9e49-11e5-803c-0d0b866b59f3.html) | SImon, SIday | reported for [NSC data nodes](https://errata.es-doc.org/static/view.html?uid=c6fa7e9f-c544-ed21-9fc5-a911d86b680f) | [#627](https://github.com/EC-Earth/ece2cmor3/issues/627) | yes | all | all | all |
 | * | all LPJ-G vars | reported for [NSC data nodes](https://errata.es-doc.org/static/view.html?uid=2d6bdc84-5dd6-499b-9de2-3aefbdf4c582) | [#830](https://dev.ec-earth.org/issues/830) | n/a | EC-Earth3-Veg-LR | SMHI | * |
-| [ifs land masked vars](https://github.com/EC-Earth/ece2cmor3/issues/671#issuecomment-730595167) | several |  | [#671](https://github.com/EC-Earth/ece2cmor3/issues/671)  [#686](https://github.com/EC-Earth/ece2cmor3/issues/686)| not possible |  |  |  |
-| [soil type related](https://github.com/EC-Earth/ece2cmor3/issues/684#issuecomment-774037986) |  |  |  [#684](https://github.com/EC-Earth/ece2cmor3/issues/684) | not possible |  |  |  |
+| [ifs land masked vars](https://github.com/EC-Earth/ece2cmor3/issues/671#issuecomment-730595167) | several | not yet | [#671](https://github.com/EC-Earth/ece2cmor3/issues/671)  [#686](https://github.com/EC-Earth/ece2cmor3/issues/686) [#922](https://dev.ec-earth.org/issues/922)| not possible | all | all | all |
+| [soil type related](https://github.com/EC-Earth/ece2cmor3/issues/684#issuecomment-774037986) | several | not yet |  [#684](https://github.com/EC-Earth/ece2cmor3/issues/684) | not possible | all | all | all |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
