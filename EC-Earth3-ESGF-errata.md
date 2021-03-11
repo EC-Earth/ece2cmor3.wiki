@@ -15,6 +15,7 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 | * | all LPJ-G vars | reported for [NSC data nodes](https://errata.es-doc.org/static/view.html?uid=2d6bdc84-5dd6-499b-9de2-3aefbdf4c582) | [#830](https://dev.ec-earth.org/issues/830) | | n/a | EC-Earth3-Veg-LR | SMHI | * |
 | [ifs land masked vars](https://github.com/EC-Earth/ece2cmor3/issues/671#issuecomment-730595167) | several | not yet | [#671](https://github.com/EC-Earth/ece2cmor3/issues/671)  [#686](https://github.com/EC-Earth/ece2cmor3/issues/686) [#922](https://dev.ec-earth.org/issues/922)| fixed v1.7.0 | not possible<br>[#691](https://github.com/EC-Earth/ece2cmor3/issues/691) [omit_mask](https://b2share.eudat.eu/records/5692faf1b52f446887f191ddd32a1381) | all | all | all |
 | [soil type related](https://github.com/EC-Earth/ece2cmor3/issues/684#issuecomment-774037986) | several | not yet |  [#684](https://github.com/EC-Earth/ece2cmor3/issues/684) | fixed v1.7.0 | not possible | all | all | all |
+| [rlds](http://clipc-services.ceda.ac.uk/dreq/u/70d7d6fc0e9c2f14624a0270bf2b99b9.html) | Amon, day, 3hr | not yet | [#953](https://dev.ec-earth.org/issues/953) |  |  |all | all | all |
 |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |
