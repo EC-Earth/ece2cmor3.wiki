@@ -39,7 +39,7 @@ See also [here](https://git.smhi.se/ec-earth/data-qa/blob/master/list-of-tests.m
 
 ## About `fx sftlf`
 
-Note that `fx sftlf` is produced directly correctly by `ece2cmor3` from `v1.8` onwards.
+Note that `fx sftlf` is produced directly correctly by `ece2cmor3` from `v1.8.0` onwards.
 
 ~~A script which produces the correct `fx sftlf`: for the AOGCM version for r1i1p1f1:~~
 
