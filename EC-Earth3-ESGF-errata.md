@@ -17,5 +17,5 @@ To keep an overview of EC-Earth3 errata (ones not yet reported at the errata ser
 | [soil type related](https://github.com/EC-Earth/ece2cmor3/issues/684#issuecomment-774037986) | several | [republished KNMI case at NSC](https://errata.es-doc.org/static/view.html?uid=3e017cd9-3b83-667b-814b-fb6a756d23f7), TODO for others |  [#684](https://github.com/EC-Earth/ece2cmor3/issues/684) [#954](https://dev.ec-earth.org/issues/954) | fixed v1.7.0 | not possible | all | all | all |
 | [rlds](http://clipc-services.ceda.ac.uk/dreq/u/70d7d6fc0e9c2f14624a0270bf2b99b9.html), rsus | Amon, day, 3hr | [Reported 'wont fix'](https://errata.es-doc.org/static/view.html?uid=f2ac91a3-0adc-fe98-8be1-81d157a7c432) | [#953](https://dev.ec-earth.org/issues/953) | not possible | not possible |all | all | all |
 | sftlf | fx | not reported | [ECE#969](https://dev.ec-earth.org/issues/969), [GH#676](https://github.com/EC-Earth/ece2cmor3/issues/676) | fixed v1.8.0 |  | all | all | all |
-|  |  |  |  |  |  |  |  |  |
+| emilnox | AERmon | not reported | [ECE#997](https://dev.ec-earth.org/issues/997) |  |  | all EC-Earth3-AerChem based | all | all |
 |  |  |  |  |  |  |  |  |  |
