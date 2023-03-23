@@ -35,7 +35,7 @@ A script which produces the correct `Ofx sftof` (see [#483](https://github.com/E
 ```
 ./data-qa/scripts/sftof.py CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/Ofx/sftof/gn/v20190926/sftof_Ofx_EC-Earth3_historical_r1i1p1f1_gn.nc
 ```
-See also [here](https://git.smhi.se/ec-earth/data-qa/blob/master/list-of-tests.md).
+See also [here](https://git.smhi.se/uwe.fladrich/data-qa/blob/master/list-of-tests.md).
 
 ## About `fx sftlf`
 
